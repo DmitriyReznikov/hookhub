@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Footer from "@/components/Footer";
 import Rain from "@/components/Rain";
 import { hooks } from "@/lib/hooks";
 
@@ -241,14 +242,7 @@ export default function Home() {
           </section>
         </main>
 
-        <footer className="flex flex-col gap-1 border-t border-slate-800 py-6 text-sm text-slate-400">
-          <p>Listed hooks belong to their authors.</p>
-          <p>
-            <a href={REPO} className="underline underline-offset-4 hover:text-sky-300">
-              HookHub on GitHub
-            </a>
-          </p>
-        </footer>
+        <Footer />
       </div>
     </div>
   );
