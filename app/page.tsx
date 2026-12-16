@@ -54,9 +54,6 @@ const faqs = [
   },
 ];
 
-const footerLink =
-  "underline-offset-4 hover:text-sky-300 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300";
-
 const btnPrimary =
   "inline-flex items-center justify-center rounded-lg bg-sky-400 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_0_30px_-4px] shadow-sky-400/60 transition hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300";
 const btnGhost =
@@ -244,54 +241,13 @@ export default function Home() {
           </section>
         </main>
 
-        <footer className="grid gap-10 border-t border-slate-800 py-10 text-sm text-slate-400 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="flex flex-col gap-3 lg:col-span-2">
-            <span className="font-mono text-lg font-semibold tracking-tight text-slate-100">
-              hook<span className="text-sky-400">hub</span>
-            </span>
-            <p className="max-w-sm leading-6">
-              A directory of open source hooks for Claude Code. Listed hooks
-              belong to their authors.
-            </p>
-          </div>
-          <nav aria-label="HookHub" className="flex flex-col gap-3">
-            <h2 className="font-semibold text-slate-100">HookHub</h2>
-            <ul className="flex flex-col gap-2">
-              <li>
-                <Link href="/hooks" className={footerLink}>
-                  Browse hooks
-                </Link>
-              </li>
-              <li>
-                <a href="#publish" className={footerLink}>
-                  Publish a hook
-                </a>
-              </li>
-              <li>
-                <a href="#faq" className={footerLink}>
-                  FAQ
-                </a>
-              </li>
-            </ul>
-          </nav>
-          <nav aria-label="Resources" className="flex flex-col gap-3">
-            <h2 className="font-semibold text-slate-100">Resources</h2>
-            <ul className="flex flex-col gap-2">
-              <li>
-                <a
-                  href="https://code.claude.com/docs/en/hooks"
-                  className={footerLink}
-                >
-                  Hooks documentation
-                </a>
-              </li>
-              <li>
-                <a href={REPO} className={footerLink}>
-                  HookHub on GitHub
-                </a>
-              </li>
-            </ul>
-          </nav>
+        <footer className="flex flex-col gap-1 border-t border-slate-800 py-6 text-sm text-slate-400">
+          <p>Listed hooks belong to their authors.</p>
+          <p>
+            <a href={REPO} className="underline underline-offset-4 hover:text-sky-300">
+              HookHub on GitHub
+            </a>
+          </p>
         </footer>
       </div>
     </div>
